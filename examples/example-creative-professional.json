@@ -1,0 +1,76 @@
+{
+  "graph_id": "pref_creative_001",
+  "version": "1.0.0",
+  "owner": "user_creative_pro",
+  "nodes": [
+    {
+      "id": "aesthetic-minimal",
+      "type": "aesthetic",
+      "value": "minimalist",
+      "confidence": 0.92,
+      "source": [
+        "portfolio",
+        "saved_items"
+      ]
+    },
+    {
+      "id": "comm-direct",
+      "type": "communication",
+      "value": "direct_concise",
+      "confidence": 0.88,
+      "source": [
+        "email_patterns"
+      ]
+    },
+    {
+      "id": "content-visual",
+      "type": "content",
+      "value": "visual_first",
+      "confidence": 0.85,
+      "source": [
+        "browsing_patterns"
+      ]
+    },
+    {
+      "id": "ethical-sustainability",
+      "type": "ethical",
+      "value": "sustainability_conscious",
+      "confidence": 0.7,
+      "source": [
+        "purchase_history"
+      ]
+    },
+    {
+      "id": "economic-quality",
+      "type": "economic",
+      "value": "quality_over_price",
+      "confidence": 0.75,
+      "source": [
+        "purchase_history"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "aesthetic-minimal",
+      "to": "comm-direct",
+      "relationship": "correlates_with",
+      "weight": 0.7
+    },
+    {
+      "from": "aesthetic-minimal",
+      "to": "content-visual",
+      "relationship": "reinforces",
+      "weight": 0.8
+    },
+    {
+      "from": "ethical-sustainability",
+      "to": "economic-quality",
+      "relationship": "correlates_with",
+      "weight": 0.6
+    }
+  ],
+  "consent": {
+    "default_sharing": "summary"
+  }
+}
